@@ -1,0 +1,102 @@
+body{margin:0;font-family:Inter,sans-serif;transition:0.3s;}
+.light{background:#fff;color:#000;}
+.dark{background:#000;color:#fff;}
+
+#chatbot-bubble{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:black;
+    color:white;
+    padding:15px;
+    border-radius:50%;
+    cursor:pointer;
+    animation:bounce 1.2s infinite;
+}
+.dark #chatbot-bubble{
+    background:white;
+    color:black;
+}
+
+@keyframes bounce{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+
+/* Chat Window */
+#chatbot-window{
+    width:350px;
+    height:500px;
+    position:fixed;
+    bottom:80px;
+    right:20px;
+    background:#fff;
+    border-radius:10px;
+    display:none;
+    flex-direction:column;
+    box-shadow:0 0 10px #0003;
+}
+.dark #chatbot-window{
+    background:#1b1b1b;
+    border:1px solid #444;
+}
+
+/* Header */
+.header{
+    padding:15px;
+    font-weight:bold;
+    border-bottom:1px solid #ddd;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.dark .header{
+    border-bottom:1px solid #333;
+}
+
+/* Messages */
+#messages{flex:1;padding:10px;overflow-y:auto;}
+
+.message{
+    max-width:80%;
+    margin:8px 0;
+    padding:10px 14px;
+    border-radius:10px;
+}
+
+.user{background:black;color:white;margin-left:auto;}
+.bot{background:#e6e6e6;color:black;margin-right:auto;}
+
+.dark .bot{background:#444;color:white;}
+.dark .user{background:#fff;color:black;}
+
+/* Typing */
+.typing{display:none;font-size:12px;padding:5px 15px;color:#777;}
+.dark .typing{color:#aaa;}
+
+/* Footer */
+.footer{display:flex;border-top:1px solid #ddd;}
+.dark .footer{border-top:1px solid #333;}
+
+.footer input{
+    flex:1;
+    border:none;
+    padding:10px;
+    outline:none;
+    background:inherit;
+    color:inherit;
+}
+.footer button{
+    padding:10px;
+    border:none;
+    cursor:pointer;
+}
+
+#emojiPanel{
+    display:none;
+    padding:10px;
+    background:#fff;
+    border-top:1px solid #ddd;
+    font-size:20px;
+}
+.dark #emojiPanel{
+    background:#222;
+    border-top:1px solid #444;
+}
